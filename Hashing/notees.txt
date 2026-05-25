@@ -1,0 +1,18 @@
+Hashing:
+        -Hashing is a technique used to convert data
+        into a fixed size value call hash value or hash code.
+
+        -Hash value help us to store and search data very fast, in simple
+        converted a big piece of information into small address
+
+eg: without hashing: 10 stdnts easy to search, 10 lakh students(searching becomes slow)
+    with hashing   : searching becomes instantly fast
+
+Time complexity: 
+                O(1) its a lookup time
+
+Use: 
+    Hash func converts input into fixed index
+
+Formula:
+        index = key % 10

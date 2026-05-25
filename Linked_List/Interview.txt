@@ -1,0 +1,7 @@
+que: when you are going to use the recurssion ?
+Ans: -when the main prob can be def in the simar sub prob then we use recurssion
+     -recurssion uses the stack memory
+
+que: difference between rucurssion and iteration
+Ans: -recc is less time efficient iteration is more.
+     -

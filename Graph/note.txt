@@ -1,0 +1,36 @@
+GRAPH-DIRECTED-WEIGHTED
+              -UNWEIGHTED
+
+     -UNDIRECTED
+
+Adjacency Matrix: an Adjacency Matrix is a square Matrix or you can say it is a 2D array
+
+{ A: [B,C,D];
+  B: [A,C,D];
+  C: [A,B,D];
+  D: [A,B,C];
+  E: [B,D]
+}
+
+GRAPH eg.
+A-------B
+|       |
+|       |
+C-------D
+
+Connections:
+*A <-> B
+*A <-> C
+*B <-> D
+*C <-> D
+
+#Adjacency Matrix Representation
+# Adjacency Matrix Representation
+
+|   | A | B | C | D |
+|---|---|---|---|---|
+| A | 0 | 1 | 1 | 0 |
+| B | 1 | 0 | 0 | 1 |
+| C | 1 | 0 | 0 | 1 |
+| D | 0 | 1 | 1 | 0 |
+

@@ -1,0 +1,2 @@
+Que: Why to use file handling?
+ans: Because it is much lighter than excel.

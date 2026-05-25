@@ -1,0 +1,9 @@
+garbage collector: calls destructor
+destructor: deallocates the memory --> gc
+
+# polymorphism: 
+compile time(overloading)
+python only suppport operator overloading
+run time(overriding)
+python supports both method and constructor overriding
+"
