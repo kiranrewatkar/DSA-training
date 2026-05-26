@@ -1,6 +1,6 @@
 #Why Python is Dyanmic?
 age=21
-name="Om"
+name="kiran"
 pi=3.14
 result=True
 print(type(age)) #Returns datatype class
